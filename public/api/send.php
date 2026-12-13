@@ -124,8 +124,8 @@ try {
   $mail->SMTPAutoTLS = false;
   $mail->Port = 25;          // Внутренний порт GoDaddy
 
-  $mail->setFrom('info@ynanchyzmat.com');
-  $mail->addAddress('info@ynanchyzmat.com');
+  $mail->setFrom('marketing@ynanchyzmat.com');
+  $mail->addAddress('marketing@ynanchyzmat.com');
   $mail->addReplyTo($email, $name);
 
   $mail->isHTML(true);
