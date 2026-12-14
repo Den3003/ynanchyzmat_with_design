@@ -8,6 +8,80 @@
   width: 100%;
   z-index: 10;
   padding: 30px 0 45px;
+
+  &__progress {
+    display: none;
+  }
+
+  &_main {
+    .footer__progress {
+      display: block;
+      margin-bottom: 30px;
+
+      @media (max-width: 1280px) {
+        margin-bottom: 15px;
+      }
+
+      @media (max-width: 1100px) {
+        margin-bottom: 0;
+      }
+    }
+
+    .footer__progress-container {
+      padding: 0;
+    }
+
+    .footer-flex {
+      display: grid;
+      width: 100%;
+      grid-template-areas: 
+      "progressbar progressbar"
+      "socials time";
+
+      @media (max-width: 584px) {
+        grid-template-areas: 
+        "progressbar progressbar"
+        "time time"
+        "socials socials";
+        // justify-content: space-between;
+      }
+
+      @media (max-width: 576px) {
+        gap: 15px 0;
+        grid-template-areas: 
+        "progressbar progressbar"
+        "time time"
+        "copyright copyright";
+      }
+    }
+
+    .footer__socials {
+      grid-area: socials;
+      
+      @media (max-width: 584px) {
+        justify-content: center;
+      }
+    }
+
+    .footer__time {
+      grid-area: time;
+
+      @media (max-width: 584px) {
+        text-align: center;
+      }
+    }
+
+    .footer__progress {
+      grid-area: progressbar;
+    }
+
+    @media (max-width: 576px) {
+      .footer__copyright {
+        grid-area: copyright;
+      }
+    }
+    
+  }
   
 
   &_contacts {
