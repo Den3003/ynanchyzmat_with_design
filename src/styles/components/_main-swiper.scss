@@ -20,7 +20,8 @@
     }
 
     @include mixins.down('xs') {
-      bottom: 86px;
+      // bottom: 86px;
+      bottom: 13vh;
     }
 
     @include mixins.landscape-short {
