@@ -14,7 +14,7 @@
 const VIDEO_SELECTOR = '[data-theme-video]';
 const POSTER_SELECTOR = '[data-theme-slide] picture';
 const SLIDE_SELECTOR = '.swiper-slide';
-const MOBILE_MQ = '(max-width: 767px)';
+const MOBILE_MQ = '(max-width: 320px)';
 
 let started = false;
 let io = null;

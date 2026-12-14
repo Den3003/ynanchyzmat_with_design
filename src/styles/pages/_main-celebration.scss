@@ -52,7 +52,7 @@
     //  Кадр смещаем выше центра: при таком сильном кропе объект съёмки
     //  иначе оказывается ровно под текстовым блоком
     @include mixins.down('sm') {
-      object-position: center 40%;
+      object-position: 75%;
     }
   }
 
@@ -68,7 +68,7 @@
         content: '';
         position: absolute;
         inset: 0;
-        background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 30%, rgba(0, 0, 0, 0.7) 100%);
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 30%, rgba(0, 0, 0, 0.5) 100%);
       }
     }
   }
@@ -191,7 +191,7 @@
   height: 100%;
 
   object-fit: cover;
-  object-position: center 60%;   // ← синхронизируйте с .main-celebration__image
+  object-position: center;   // ← синхронизируйте с .main-celebration__image
 
   opacity: 0;
   transition: opacity 700ms ease;
@@ -203,9 +203,21 @@
   &.is-ready { opacity: 1; }
 }
 
+@media (max-width: 1280px) {
+  .main-celebration__video {
+    object-position: 60%;     // ← синхронизируйте с мобильным __image
+  }
+}
+
+@media (max-width: 1110px) {
+  .main-celebration__video {
+    object-position: 70%;     // ← синхронизируйте с мобильным __image
+  }
+}
+
 @media (max-width: 767px) {
   .main-celebration__video {
-    object-position: center;     // ← синхронизируйте с мобильным __image
+    object-position: 75%;     // ← синхронизируйте с мобильным __image
   }
 }
 
