@@ -33,7 +33,7 @@ import { initHeroVideo } from './modules/hero-video.js';
 
 
 const loader = initLoader({
-  minVisible: 1850,
+  minVisible: 3850,
   maxWait: 6000,
 });
 initPageTransition(loader);

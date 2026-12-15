@@ -6,7 +6,7 @@ const DEFAULTS = {
   selector:   '[data-loader]',
   blankClass: 'yh-loader--blank',
   minVisible: 2950, // полная секвенция: 2.35s + 0.6s
-  maxWait:    6000, // страховка: скрыть в любом случае
+  maxWait:    8000, // страховка: скрыть в любом случае
 };
 
 export function initLoader(userOptions = {}) {
