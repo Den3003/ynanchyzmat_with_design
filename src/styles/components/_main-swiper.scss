@@ -41,7 +41,7 @@
     }
   }
 
-  &__progress-paused {
+ /*  &__progress-paused {
     all: unset;
     padding: 5px 5px;
     background: variable.$color-about-gray-bg;
@@ -54,7 +54,7 @@
     @include mixins.touch {
       display: flex;
     }
-  }
+  } */
 
   &__progress-icon {
     width: 24px;
@@ -100,16 +100,28 @@
     background-color: variable.$color-orange-primary;
 
     &.is-active {
-      height: 10px;
-      background-color: rgb(95%, 44%, 13%, .5);
+      height: 8px;
+      background-color: variable.$color-orange-primary;
     }
 
     @include mixins.down('xs') {
       height: 3px;
 
       &.is-active {
-        height: 6px;
+        height: 5px;
       }
     }
+  }
+
+  &__progress-button {
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    font-size: 0;
+    // appearance: none;
+    // -webkit-appearance: none;
+    border-radius: 0;
+    border: none;
+    background-color: transparent;
   }
 }
