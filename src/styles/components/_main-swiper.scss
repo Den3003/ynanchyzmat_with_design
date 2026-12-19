@@ -113,6 +113,16 @@
     }
   }
 
+  &__progress-button-circle {
+    color: variable.$color-orange-primary;
+    transition: color .6s cubic-bezier(.55, 0, .1, 1);
+  }
+
+  &__progress-button-arrow {
+    color: white;
+    transition: color .6s cubic-bezier(.55, 0, .1, 1);
+  }
+
   &__progress-button {
     padding: 0;
     margin: 0;
@@ -123,5 +133,15 @@
     border-radius: 0;
     border: none;
     background-color: transparent;
+
+    &:hover {
+      .main-swiper__progress-button-circle {
+        color: white;
+      }
+
+      .main-swiper__progress-button-arrow {
+        color: variable.$color-orange-primary;
+      }
+    }
   }
 }
